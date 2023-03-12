@@ -1,5 +1,5 @@
 |Identifikator|1|
-|Zahtjev|Općeniti opis |-----
+|Zahtjev|Općeniti opis |
 |Obrazloženje|
 |Način provjere|
 |Prioritet|
